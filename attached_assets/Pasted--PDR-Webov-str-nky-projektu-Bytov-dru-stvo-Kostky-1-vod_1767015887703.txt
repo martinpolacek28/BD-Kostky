@@ -1,0 +1,241 @@
+# PDR – Webové stránky projektu **Bytové družstvo Kostky**
+
+---
+
+## 1. Úvod & základní informace o projektu
+
+**Název projektu:** Bytové družstvo Kostky
+**Typ projektu:** Družstevní bydlení – novostavba
+**Lokalita:** Staré Pavlovice, Liberec
+
+### Charakteristika lokality
+
+* Obchody, školy, školky a služby pro každodenní život v docházkové vzdálenosti
+* Sportoviště, cyklostezky a zeleň pro aktivní odpočinek
+* Klidná lokalita kombinující městský komfort s blízkostí přírody
+
+### Popis konceptu projektu
+
+Projekt Bytové družstvo Kostky vzniká s důrazem na:
+
+* dostupné bydlení
+* férovou a pevnou cenu
+* kvalitní standard bydlení
+* dlouhodobou stabilitu družstevního modelu
+
+Webové stránky budou sloužit jako **oficiální informační a postupně prodejní kanál projektu**.
+
+---
+
+## 2. Cíle webu
+
+### Fáze 1 – Informační web
+
+Hlavním cílem je:
+
+* poskytnout jasné a srozumitelné informace o projektu
+* představit cenu, lokalitu a princip financování
+* umožnit kontaktování bytového družstva při projevení zájmu
+
+**Úspěch fáze 1:**
+
+* počet relevantních kontaktů
+* délka návštěvy webu
+* pochopení konceptu družstevního bydlení návštěvníky
+
+### Fáze 2 – Prodejní & marketingová platforma
+
+* generování leadů
+* marketingová podpora projektu
+* evidence transakcí, rezervací a komunikace s klienty
+
+**Úspěch fáze 2:**
+
+* počet rezervací
+* konverzní poměr
+* efektivita marketingových kampaní
+
+---
+
+## 3. Cílové skupiny
+
+### Primární cílová skupina (fáze 1)
+
+* osoby oslovené přímým kontaktem
+* lidé s předběžným zájmem o dostupné bydlení v Liberci
+
+### Sekundární cílová skupina (fáze 2)
+
+* široká veřejnost
+* mladé rodiny
+* jednotlivci bez možnosti hypotéky
+* investoři hledající dlouhodobě stabilní bydlení
+
+**Specifické potřeby cílových skupin:**
+
+* jednoduché vysvětlení družstevního modelu
+* důvěryhodnost a transparentnost
+* jasná cena a splátky
+
+---
+
+## 4. Klíčové funkce webu
+
+### Homepage
+
+**Cíl:** Zaujmout, vysvětlit a vyvolat zájem
+
+**Hlavní sdělení (copy):**
+
+* Nové družstevní byty v Liberci
+* Již brzy v prodeji!
+* Připravujeme moderní družstevní byty v atraktivní lokalitě
+* Dostupné bydlení pro každého v Liberci
+* Bez hypotéky a splacení do 20 let
+* Úrok od 1,9 %
+* Ceny od 1.350.000 Kč
+* Možnost osobního vlastnictví
+* Cena od 45.000 Kč/m² – pevná, férová, dostupná cena
+* Plánované dokončení 2030–2035
+* Flexibilita nákupu – možnost začít malou investicí
+
+**Funkční prvky:**
+
+* jasné CTA (Kontaktujte nás / Mám zájem)
+* přehledné shrnutí projektu
+
+---
+
+### Stránka „Možnosti nákupu nemovitosti / Ceník"
+
+**Cíl:** Vysvětlit cenu, splácení a proces vstupu do družstva
+
+**Obsah:**
+
+* Cena od 45.000 Kč/m² (pevná cena)
+* Plánovaná výstavba až 310 bytů
+* Časový harmonogram 2030–2035
+* Flexibilní vstup do projektu
+* Transparentní model splácení
+* Modelový příklad financování
+
+**Doporučené funkce:**
+
+* tabulka cen
+* jednoduchý modelový výpočet
+* možnost stažení dokumentu (PDF)
+
+---
+
+### Stránka „Kontakt"
+
+**Cíl:** Budování důvěry a umožnění přímé komunikace
+
+**Obsah:**
+
+* kontaktní formulář
+* základní kontaktní údaje
+* představení zakládajících členů družstva
+* krátký text o hodnotách a vizi družstva
+
+---
+
+## 5. Obsahová struktura webu
+
+* Homepage
+* Ceník / Možnosti nákupu
+* Kontakt
+
+(Struktura je navržena minimalisticky s možností budoucího rozšíření ve fázi 2.)
+
+---
+
+## 6. UX & UI požadavky
+
+* moderní a čistý design
+* primárně optimalizováno pro mobilní zařízení
+* přehledné zobrazení cen a splátek
+* důraz na důvěryhodnost a čitelnost
+
+**UX principy:**
+
+* minimum kliknutí k důležitým informacím
+* jasná hierarchie informací
+* opakované CTA prvky
+
+---
+
+## 7. Obsah & copywriting (doporučení)
+
+**Tone of voice:**
+
+* srozumitelný
+* transparentní
+* klidný a profesionální
+
+**Doporučení:**
+
+* vysvětlovat pojmy (družstvo, anuita, podíl)
+* vyhnout se agresivnímu marketingu
+* zdůrazňovat dlouhodobou stabilitu
+
+---
+
+## 8. Technické požadavky
+
+* CMS (např. WordPress)
+* responzivní design
+* rychlé načítání
+* SEO základ (nadpisy, metadata)
+* zabezpečení (HTTPS)
+
+---
+
+## 9. Právní & legislativní požadavky
+
+* GDPR (cookies, formuláře)
+* zásady ochrany osobních údajů
+* právní upozornění:
+
+  * informace nejsou závaznou nabídkou
+  * ceny a parametry mohou být upraveny
+
+---
+
+## 10. Provoz & správa webu
+
+* správa obsahu: pověřená osoba družstva
+* aktualizace informací dle vývoje projektu
+* jednoduchá editace textů
+
+---
+
+## 11. Harmonogram (orientační)
+
+* Analýza & PDR: hotovo
+* Návrh struktury a designu
+* Vývoj webu
+* Testování
+* Spuštění fáze 1
+
+---
+
+## 12. Rizika & omezení
+
+* změny legislativy
+* úpravy projektu v čase
+* dlouhý investiční horizont
+
+---
+
+## 13. Budoucí rozšíření (Fáze 2)
+
+* evidence klientů
+* rezervační systém
+* správa bytových jednotek
+* marketingové nástroje
+* klientská zóna
+
+---
+
+**Tento PDR slouží jako závazný podklad pro návrh, vývoj a další rozvoj webových stránek projektu Bytové družstvo Kostky.**
