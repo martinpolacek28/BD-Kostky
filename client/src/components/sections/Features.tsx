@@ -21,7 +21,7 @@ const features = [
   {
     icon: PieChart,
     title: "Mějte výdaje pod kontrolou",
-    description: "Pevná a férová cena od 45 000 Kč/m². Transparentní podmínky pro všechny."
+    description: "Pevná a férová cena od 85 000 Kč/m². Transparentní podmínky pro všechny."
   }
 ];
 
