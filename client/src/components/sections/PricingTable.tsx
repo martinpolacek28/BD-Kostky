@@ -28,7 +28,7 @@ export function PricingTable() {
           </h2>
           <p className="text-lg text-muted-foreground">
             Férová cena od 85 000 Kč/m². Žádné skryté poplatky. 
-            Vstupte do družstva s minimálním vkladem a zbytek splácejte formou nájmu.
+            Vstupte do družstva s minimálním vkladem a zbytek splácejte formou úhrady členského podílu za byt.
           </p>
         </div>
 
