@@ -142,19 +142,23 @@ export function PricingTable() {
               </TableHeader>
               <TableBody>
                 <TableRow className="border-border hover:bg-transparent">
-                  <TableCell className="font-medium text-white">Cena bytu (3+kk, 70m²)</TableCell>
-                  <TableCell className="text-right text-white">3 150 000 Kč</TableCell>
+                  <TableCell className="font-medium text-white">Cena bytu (3+kk, 65m² při 85 000 Kč/m²)</TableCell>
+                  <TableCell className="text-right text-white">5 525 000 Kč</TableCell>
                 </TableRow>
                 <TableRow className="border-border hover:bg-transparent">
-                  <TableCell className="font-medium text-white">Členský vklad (25%)</TableCell>
-                  <TableCell className="text-right text-primary font-bold">787 500 Kč</TableCell>
+                  <TableCell className="font-medium text-white">Členský vklad (vstup do družstva)</TableCell>
+                  <TableCell className="text-right text-primary font-bold">10 000 Kč</TableCell>
+                </TableRow>
+                <TableRow className="border-border hover:bg-transparent">
+                  <TableCell className="font-medium text-white">Úhrada (30% ceny)</TableCell>
+                  <TableCell className="text-right text-white">1 657 500 Kč</TableCell>
                 </TableRow>
                 <TableRow className="border-border hover:bg-transparent">
                   <TableCell className="font-medium text-white">Měsíční splátka (anuita)</TableCell>
-                  <TableCell className="text-right text-white">cca 12 500 Kč</TableCell>
+                  <TableCell className="text-right text-white">19 884 Kč</TableCell>
                 </TableRow>
                 <TableRow className="border-border hover:bg-transparent">
-                  <TableCell className="font-medium text-white">Doba splácení</TableCell>
+                  <TableCell className="font-medium text-white">Doba splácení (1,9% p.a.)</TableCell>
                   <TableCell className="text-right text-white">20 let</TableCell>
                 </TableRow>
               </TableBody>
