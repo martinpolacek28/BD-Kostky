@@ -71,24 +71,24 @@ export function PricingTable() {
             </div>
             <CardHeader>
               <CardTitle className="text-2xl font-bold text-white">3+kk</CardTitle>
-              <CardDescription>Pro rodiny s dětmi</CardDescription>
+              <CardDescription>Pro rodiny s dětmi (65m²)</CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="text-4xl font-bold text-primary">
-                od 3.2 mil. Kč
+                5 525 000 Kč
               </div>
               <ul className="space-y-3 text-sm text-muted-foreground">
                 <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> 65 - 85 m²
+                  <Check className="w-4 h-4 text-primary" /> Členský vklad (vstup do družstva) 10 000 Kč
                 </li>
                 <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> Prostorná lodžie
+                  <Check className="w-4 h-4 text-primary" /> Úhrada 30% - 1 657 000 Kč
                 </li>
                 <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> Parkovací stání
+                  <Check className="w-4 h-4 text-primary" /> Měsíční splátka (anuita) - 19 884 Kč
                 </li>
                 <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> Sklepní kóje
+                  <Check className="w-4 h-4 text-primary" /> Doba splácení (1,9% p.a.) - 20 let
                 </li>
               </ul>
             </CardContent>
