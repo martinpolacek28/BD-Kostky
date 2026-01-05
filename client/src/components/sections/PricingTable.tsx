@@ -41,7 +41,7 @@ export function PricingTable() {
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="text-4xl font-bold text-primary">
-                od 1.35 mil. Kč
+                od 2.55 mil. Kč
               </div>
               <ul className="space-y-3 text-sm text-muted-foreground">
                 <li className="flex items-center gap-2">
@@ -75,7 +75,7 @@ export function PricingTable() {
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="text-4xl font-bold text-primary">
-                5 525 000 Kč
+                od 5.52 mil. Kč
               </div>
               <ul className="space-y-3 text-sm text-muted-foreground">
                 <li className="flex items-center gap-2">
