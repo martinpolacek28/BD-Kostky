@@ -79,16 +79,13 @@ export function PricingTable() {
               </div>
               <ul className="space-y-3 text-sm text-muted-foreground">
                 <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> Členský vklad (vstup do družstva) 10 000 Kč
+                  <Check className="w-4 h-4 text-primary" /> od 65 m²
                 </li>
                 <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> Úhrada 30% - 1 657 000 Kč
+                  <Check className="w-4 h-4 text-primary" /> Balkon nebo terasa
                 </li>
                 <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> Měsíční splátka (anuita) - 19 884 Kč
-                </li>
-                <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> Doba splácení (1,9% p.a.) - 20 let
+                  <Check className="w-4 h-4 text-primary" /> Sklepní kóje
                 </li>
               </ul>
             </CardContent>
