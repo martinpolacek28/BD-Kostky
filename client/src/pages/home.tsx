@@ -23,7 +23,7 @@ export default function Home() {
               viewport={{ once: true }}
             >
               <h2 className="text-3xl md:text-4xl font-heading font-bold text-white mb-6">
-                Chcete bydlet ve vlastním do roku 2030?
+                Chcete bydlet ve vlastním?
               </h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
                 Připojte se k Bytovému družstvu Kostky ještě dnes a zajistěte si své místo v projektu.
