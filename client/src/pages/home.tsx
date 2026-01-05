@@ -26,7 +26,7 @@ export default function Home() {
                 Chcete bydlet ve vlastním?
               </h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
-                Připojte se k Bytovému družstvu Kostky ještě dnes a zajistěte si své místo v projektu.
+                Připojte se k Bytovému družstvu Kostky ještě dnes a zajistěte si své místo v projektu, který předpokládá dokončení první etapy a nastěhování v roce 2030.
               </p>
             </motion.div>
           </div>
