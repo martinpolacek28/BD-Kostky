@@ -32,7 +32,7 @@ export function Hero() {
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8">
               Moderní družstevní byty v atraktivní lokalitě Staré Pavlovice. 
-              Bez hypotéky, s úrokem od 1,9 % a cenou od 1 350 000 Kč.
+              Bez hypotéky, s úrokem od 1,9 % a cenou od 2 550 000 Kč.
             </p>
           </motion.div>
 
