@@ -104,22 +104,19 @@ export function PricingTable() {
           {/* Large Apartment */}
           <Card className="bg-card border-border hover:border-primary/50 transition-colors">
             <CardHeader>
-              <CardTitle className="text-2xl font-bold text-white">4+kk a větší</CardTitle>
-              <CardDescription>Nadstandardní bydlení</CardDescription>
+              <CardTitle className="text-2xl font-bold text-white">Speciální nabídka</CardTitle>
+              <CardDescription>Nadstandartní cena</CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="text-4xl font-bold text-primary">
-                od 4.5 mil. Kč
+                od 45 000 Kč/m²
               </div>
               <ul className="space-y-3 text-sm text-muted-foreground">
                 <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> 90+ m²
+                  <Check className="w-4 h-4 text-primary" /> Investice již od 100 000 Kč
                 </li>
                 <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> Terasa s výhledem
-                </li>
-                <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> 2x Parkovací stání
+                  <Check className="w-4 h-4 text-primary" /> Omezená nabídka
                 </li>
               </ul>
             </CardContent>
