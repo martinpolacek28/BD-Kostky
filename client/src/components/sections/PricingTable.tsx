@@ -27,7 +27,7 @@ export function PricingTable() {
             Transparentní <span className="text-primary">ceník</span>
           </h2>
           <p className="text-lg text-muted-foreground">
-            Férová cena od 45 000 Kč/m². Žádné skryté poplatky. 
+            Férová cena od 85 000 Kč/m². Žádné skryté poplatky. 
             Vstupte do družstva s minimálním vkladem a zbytek splácejte formou nájmu.
           </p>
         </div>
