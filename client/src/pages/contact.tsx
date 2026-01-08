@@ -16,7 +16,7 @@ export default function Contact() {
                 Jsme tu pro vás
               </h1>
               <p className="text-xl text-muted-foreground mb-8">
-                Rádi vám zodpovíme veškeré dotazy ohledně projektu Bytové družstvo Kostky. 
+                Rádi vám zodpovíme veškeré dotazy ohledně projektu Bytové družstvo Kostky Liberec. 
                 Neváhejte nás kontaktovat.
               </p>
 

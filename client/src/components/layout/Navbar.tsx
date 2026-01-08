@@ -1,9 +1,10 @@
 import { Link, useLocation } from "wouter";
 import { cn } from "@/lib/utils";
-import { Menu, X, Box } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import logoImage from "@assets/e05c2b0c-e79f-4a8b-ba5c-fabfa25609fe_1767861757888.JPG";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -33,12 +34,7 @@ export function Navbar() {
       <div className="container mx-auto px-4 flex items-center justify-between">
         <Link href="/">
           <a className="flex items-center gap-2 group cursor-pointer">
-            <div className="bg-primary/20 p-2 rounded-lg group-hover:bg-primary/30 transition-colors">
-              <Box className="w-6 h-6 text-primary" strokeWidth={2.5} />
-            </div>
-            <span className="font-heading font-bold text-xl tracking-tight text-white">
-              BD Kostky
-            </span>
+            <img src={logoImage} alt="Bytové družstvo Kostky Liberec" className="h-12 w-auto" />
           </a>
         </Link>
 

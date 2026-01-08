@@ -63,7 +63,7 @@ export function Features() {
             </h2>
             <p className="text-lg text-muted-foreground mb-8">
               Kombinujeme svobodu osobního vlastnictví s dostupností nájemního bydlení.
-              Projekt Bytové družstvo Kostky přináší moderní standard do Liberce.
+              Projekt Bytové družstvo Kostky Liberec přináší moderní standard do Liberce.
             </p>
             
             <ul className="space-y-4">

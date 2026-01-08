@@ -1,5 +1,6 @@
-import { Box, Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { Link } from "wouter";
+import logoImage from "@assets/e05c2b0c-e79f-4a8b-ba5c-fabfa25609fe_1767861757888.JPG";
 
 export function Footer() {
   return (
@@ -8,10 +9,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           <div className="md:col-span-2 space-y-4">
             <div className="flex items-center gap-2">
-              <Box className="w-6 h-6 text-primary" strokeWidth={2.5} />
-              <span className="font-heading font-bold text-xl text-white">
-                Bytové družstvo Kostky
-              </span>
+              <img src={logoImage} alt="Bytové družstvo Kostky Liberec" className="h-12 w-auto" />
             </div>
             <p className="text-muted-foreground max-w-sm">
               Dostupné družstevní bydlení v Liberci. Moderní architektura,
@@ -60,7 +58,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-border pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Bytové družstvo Kostky. Všechna práva vyhrazena.</p>
+          <p>&copy; {new Date().getFullYear()} Bytové družstvo Kostky Liberec. Všechna práva vyhrazena.</p>
         </div>
       </div>
     </footer>
