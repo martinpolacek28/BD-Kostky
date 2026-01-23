@@ -14,8 +14,8 @@ export default function Home() {
         <Features />
         
         {/* Quick CTA Section */}
-        <section className="py-20 bg-primary/5 border-y border-primary/10">
-          <div className="container px-4 text-center">
+        <section className="py-20 bg-primary/5 border-y border-primary/10 flex justify-center w-full">
+          <div className="container px-4 text-center flex flex-col items-center">
             <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
