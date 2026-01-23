@@ -8,9 +8,9 @@ export default function Contact() {
   return (
     <div className="min-h-screen bg-background flex flex-col">
       <Navbar />
-      <main className="flex-grow pt-24">
-        <div className="container px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-12">
+      <main className="flex-grow pt-24 flex flex-col items-center w-full">
+        <div className="container px-4 flex flex-col items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-12 w-full">
             <div>
               <h1 className="text-4xl md:text-5xl font-heading font-bold text-white mb-6">
                 Jsme tu pro vás
