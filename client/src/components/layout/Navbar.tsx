@@ -27,7 +27,7 @@ export function Navbar() {
   return (
     <nav
       className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-transparent flex justify-center",
+        "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-transparent flex justify-center overflow-hidden",
         isScrolled ? "bg-background/80 backdrop-blur-md border-border py-4" : "bg-transparent py-6"
       )}
     >

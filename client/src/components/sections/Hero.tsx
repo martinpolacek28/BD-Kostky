@@ -16,8 +16,8 @@ export function Hero() {
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-background/40" />
       </div>
 
-      <div className="container relative z-10 px-4 pt-20">
-        <div className="max-w-3xl mx-auto text-center space-y-8">
+      <div className="container relative z-10 px-4 pt-20 flex flex-col items-center">
+        <div className="max-w-3xl mx-auto text-center space-y-8 flex flex-col items-center">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
