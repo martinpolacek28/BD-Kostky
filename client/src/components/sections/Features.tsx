@@ -29,7 +29,7 @@ export function Features() {
   return (
     <section className="py-24 bg-background relative overflow-hidden flex justify-center w-full">
       {/* Decorative gradient blob */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[100px] pointer-events-none" />
+      <div className="hidden md:block absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-primary/5 rounded-full blur-[100px] pointer-events-none" />
 
       <div className="container relative z-10 px-4">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
