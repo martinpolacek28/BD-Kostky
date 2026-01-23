@@ -49,7 +49,7 @@ export function ContactForm() {
   }
 
   return (
-    <section className="py-24 relative overflow-hidden">
+    <section className="py-24 relative overflow-hidden flex justify-center w-full">
       <div className="container px-4 max-w-xl mx-auto relative z-10">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-white mb-4">

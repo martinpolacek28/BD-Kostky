@@ -20,7 +20,7 @@ import {
 
 export function PricingTable() {
   return (
-    <section className="py-24 bg-card/30 relative">
+    <section className="py-24 bg-card/30 relative flex justify-center w-full">
       <div className="container px-4">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl md:text-5xl font-heading font-bold text-white mb-6">
