@@ -49,7 +49,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3 text-muted-foreground">
                 <Phone className="w-5 h-5 text-primary" />
-                <span>+420 123 456 789</span>
+                <span>+420 704 413 413</span>
               </li>
             </ul>
           </div>

@@ -47,7 +47,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="text-lg font-bold text-white">Telefon</h3>
-                    <p className="text-muted-foreground">+420 123 456 789</p>
+                    <p className="text-muted-foreground">+420 704 413 413</p>
                   </div>
                 </div>
               </div>
