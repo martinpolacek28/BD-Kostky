@@ -30,9 +30,12 @@ export function Hero() {
               Opravdu dostupné <br />
               <span className="text-primary">bydlení v Liberci</span>
             </h1>
-            <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8">
+            <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-4">
               Moderní družstevní byty v atraktivní lokalitě Staré Pavlovice. 
               Bez hypotéky, s úrokem od 1,9 % a cenou od 2 550 000 Kč.
+            </p>
+            <p className="text-lg md:text-xl text-white font-bold max-w-2xl mx-auto mb-8">
+              Rok 2026 začínáme a předpoklad dokončení první etapy a nastěhování v roce 2030.
             </p>
           </motion.div>
 
