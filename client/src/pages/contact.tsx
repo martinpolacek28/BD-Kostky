@@ -1,7 +1,7 @@
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { ContactForm } from "@/components/sections/ContactForm";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone, Star } from "lucide-react";
 import lifestyleImage from "@assets/generated_images/happy_family_walking_in_a_park_near_apartment_buildings.png";
 
 export default function Contact() {
@@ -23,11 +23,31 @@ export default function Contact() {
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                    <Star className="w-6 h-6 text-primary" />
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-bold text-white">Název projektu</h3>
+                    <p className="text-muted-foreground">Bytové družstvo KOSTKY Liberec</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
                     <MapPin className="w-6 h-6 text-primary" />
                   </div>
                   <div>
                     <h3 className="text-lg font-bold text-white">Adresa projektu</h3>
                     <p className="text-muted-foreground">Staré Pavlovice, Liberec<br />460 01 Liberec</p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <div className="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                    <MapPin className="w-6 h-6 text-primary" />
+                  </div>
+                  <div>
+                    <h3 className="text-lg font-bold text-white">Kontaktní adresa</h3>
+                    <p className="text-muted-foreground">nám. Soukenné 613/3<br />460 01 Liberec</p>
                   </div>
                 </div>
 
