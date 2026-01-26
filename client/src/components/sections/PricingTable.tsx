@@ -99,28 +99,31 @@ export function PricingTable() {
           </Card>
 
           {/* Large Apartment */}
-          <Card className="bg-card border-border hover:border-primary/50 transition-colors">
+          <Card className="bg-card border-red-500/50 relative shadow-[0_0_30px_rgba(239,68,68,0.15)] transition-colors hover:border-red-500">
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider animate-pulse">
+              Časově omezeno
+            </div>
             <CardHeader>
               <CardTitle className="text-2xl font-bold text-white">Speciální nabídka</CardTitle>
-              <CardDescription>Nadstandartní cena</CardDescription>
+              <CardDescription className="text-red-400 font-medium">Aktuálně spuštěno</CardDescription>
             </CardHeader>
             <CardContent className="space-y-6">
-              <div className="text-4xl font-bold text-primary">
+              <div className="text-4xl font-bold text-red-500">
                 od 45 000 Kč/m²
               </div>
               <ul className="space-y-3 text-sm text-muted-foreground">
                 <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> Investice již od 100 000 Kč
+                  <Check className="w-4 h-4 text-red-500" /> Investice již od 100 000 Kč
                 </li>
-                <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-primary" /> Omezená nabídka
+                <li className="flex items-center gap-2 text-red-400 font-semibold">
+                  <Check className="w-4 h-4 text-red-500" /> Omezená nabídka pro prvních 5 zájemců
                 </li>
               </ul>
             </CardContent>
             <CardFooter>
               <Link href="/kontakt" className="w-full">
-                <Button className="w-full bg-secondary hover:bg-secondary/80 text-white font-bold">
-                  Poptat dostupnost
+                <Button className="w-full bg-red-600 hover:bg-red-700 text-white font-bold border-none">
+                  Chci využít nabídku
                 </Button>
               </Link>
             </CardFooter>
