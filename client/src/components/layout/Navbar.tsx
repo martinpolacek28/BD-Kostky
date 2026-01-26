@@ -52,9 +52,9 @@ export function Navbar() {
               </a>
             </Link>
           ))}
-          <Link href="/kontakt">
+          <Link href="/registrace">
             <Button className="bg-primary text-primary-foreground hover:bg-primary/90 font-bold">
-              Mám zájem
+              Registrace
             </Button>
           </Link>
         </div>
@@ -80,9 +80,9 @@ export function Navbar() {
                   </a>
                 </Link>
               ))}
-              <Link href="/kontakt">
+              <Link href="/registrace">
                 <Button className="w-full bg-primary text-primary-foreground font-bold">
-                  Mám zájem
+                  Registrace
                 </Button>
               </Link>
             </div>

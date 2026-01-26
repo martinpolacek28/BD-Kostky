@@ -8,6 +8,7 @@ import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
 import Pricing from "@/pages/pricing";
 import Contact from "@/pages/contact";
+import Registration from "@/pages/registration";
 
 function ScrollToTop() {
   const [location] = useLocation();
@@ -25,6 +26,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/cenik" component={Pricing} />
       <Route path="/kontakt" component={Contact} />
+      <Route path="/registrace" component={Registration} />
       <Route component={NotFound} />
     </Switch>
   );
