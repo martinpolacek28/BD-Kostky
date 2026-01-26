@@ -261,7 +261,7 @@ ${values.name}
                         </FormControl>
                         <div className="space-y-1 leading-none">
                           <FormLabel>
-                            Souhlasím se stanovami družstva
+                            Potvrzuji, že jsem si řádně prostudoval <a href="/documents/stanovy_bytoveho_druzstva_kostky.pdf" target="_blank" className="text-primary hover:underline font-bold">STANOVY Bytového družstva KOSTKY Liberec</a> a souhlasím s obsahem těchto Stanov.
                           </FormLabel>
                           <FormMessage />
                         </div>
