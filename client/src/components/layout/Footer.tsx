@@ -45,7 +45,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3 text-muted-foreground">
                 <Mail className="w-5 h-5 text-primary" />
-                <a href="mailto:info@bdkostky.cz" className="hover:text-white transition-colors">info@bdkostky.cz</a>
+                <a href="mailto:info@kostkyliberec.cz" className="hover:text-white transition-colors">info@kostkyliberec.cz</a>
               </li>
               <li className="flex items-center gap-3 text-muted-foreground">
                 <Phone className="w-5 h-5 text-primary" />

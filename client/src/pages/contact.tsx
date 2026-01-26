@@ -37,7 +37,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="text-lg font-bold text-white">Email</h3>
-                    <a href="mailto:info@bdkostky.cz" className="text-muted-foreground hover:text-primary transition-colors">info@bdkostky.cz</a>
+                    <a href="mailto:info@kostkyliberec.cz" className="text-muted-foreground hover:text-primary transition-colors">info@kostkyliberec.cz</a>
                   </div>
                 </div>
 
