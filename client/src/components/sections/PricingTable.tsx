@@ -116,7 +116,7 @@ export function PricingTable() {
                   <Check className="w-4 h-4 text-red-500" /> Investice již od 100 000 Kč
                 </li>
                 <li className="flex items-center gap-2 text-red-400 font-semibold">
-                  <Check className="w-4 h-4 text-red-500" /> Omezená nabídka pro prvních 5 zájemců
+                  <Check className="w-4 h-4 text-red-500" /> Omezená nabídka
                 </li>
               </ul>
             </CardContent>
